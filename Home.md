@@ -5,5 +5,5 @@
 
 # Equipes
 
-* Mobile: Henrique Targas, Luan, Guilherme Henrique, Erica, Airana, Mônica
+* Mobile: Henrique Targas, Luan, Guilherme Henrique, Erica, Airana, Mônica, Thamila
 * Backend: Danieli, Marcos Vinicius, Henrique Tada, Lucas Masaharu
